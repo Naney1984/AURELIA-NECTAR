@@ -52,7 +52,7 @@ export const BEATS: Beat[] = [
   {
     id: "beat-2",
     t: "00:03.5 — 00:07.0",
-    range: [3.5, 7],
+    range: [3.5, 7.0],
     title: "Бит 2 — сфера → янтарный нектар",
     tag: "ORBIT 30°",
     subject:
@@ -63,7 +63,7 @@ export const BEATS: Beat[] = [
   {
     id: "beat-3",
     t: "00:07.0 — 00:10.0",
-    range:,
+    range: [7.0, 10.0],
     title: "Бит 3 — явление флакона AURELIA NECTAR",
     tag: "HERO PRODUCT SHOT",
     subject:
@@ -74,7 +74,7 @@ export const BEATS: Beat[] = [
   {
     id: "loop",
     t: "10.0 s — PACKSHOT",
-    range:,
+    range: [10.0, 12.0],
     title: "Финальный кадр для рекламы",
     tag: "READY FOR ADS",
     subject:
